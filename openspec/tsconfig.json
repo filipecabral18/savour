@@ -1,0 +1,25 @@
+{
+  "//": "tsconfig isolado do harness OpenSpec. Resolve @types/jest e os imports do backend sem tocar na config do app. Tipos de teste carregados só aqui.",
+  "compilerOptions": {
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "target": "ES2023",
+    "lib": ["ES2023"],
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "resolveJsonModule": true,
+    "skipLibCheck": true,
+    "strictNullChecks": true,
+    "forceConsistentCasingInFileNames": true,
+    "noEmit": true,
+    "baseUrl": ".",
+    "types": ["jest", "node"],
+    "typeRoots": [
+      "../apps/backend/node_modules/@types",
+      "../node_modules/@types"
+    ]
+  },
+  "include": ["tests/**/*.ts", "support/**/*.ts"]
+}
